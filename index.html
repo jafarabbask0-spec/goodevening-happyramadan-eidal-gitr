@@ -1,0 +1,158 @@
+
+<!DOCTYPE html
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>♥TALHA TRADER♥</title>
+<link rel="icon" href="https://i.ibb.co/fVt97QbB/Gemini-Generated-Image-2kem4w2kem4w2kem.png" type="image/png">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: white;
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Rainbow Animation for Text */
+        .rainbow {
+            background: linear-gradient(to right, #ff0000, #ff8000, #ffff00, #00ff00, #00ffff, #0000ff, #8000ff, #ff0000);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: move-colors 3s linear infinite;
+            font-weight: bold;
+        }
+
+        @keyframes move-colors {
+            to { background-position: 200% center; }
+        }
+
+        /* Login Screen */
+        #login-screen {
+            text-align: center;
+            background: #111;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #333;
+            width: 300px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background: #222;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(to right, #ff0000, #8000ff);
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Telegram Message (Before login - Chhota size) */
+        .telegram-info {
+            margin-top: 15px;
+            font-size: 0.75rem; /* Bohat chhota size */
+            color: #bbb;
+        }
+
+        /* Main Content (Hidden) */
+        #main-content {
+            display: none;
+            width: 90%;
+            max-width: 650px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
+        }
+
+        .line {
+            flex-grow: 1;
+            height: 2px;
+            margin: 0 15px;
+            background: linear-gradient(to right, #ff0000, #00ff00, #0000ff, #ff0000);
+            background-size: 200% auto;
+            animation: move-colors 3s linear infinite;
+        }
+
+        .urdu { direction: rtl; }
+
+        .emojis {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-top: 15px;
+        }
+
+        /* Lock kholne ke baad ka Footer (Small) */
+        .footer-small {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.85rem; /* Chhota size jaisa aapne kaha */
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="login-screen">
+        <h3 class="rainbow">Locked</h3>
+        <input type="text" id="user" placeholder="Username">
+        <input type="password" id="pass" placeholder="Password">
+        <button onclick="checkLogin()">Unlock</button>
+        
+        <div class="telegram-info">
+            Hello karwane ke liye Telegram par rabta karein:<br>
+            <span class="rainbow">@TALHATRADER3</span>
+        </div>
+    </div>
+
+    <div id="main-content">
+        <div class="row"><div class="rainbow">2,02,2026</div><div class="line"></div><div class="rainbow urdu">شب برات</div></div>
+        <div class="row"><div class="rainbow">18,02,2026</div><div class="line"></div><div class="rainbow urdu">رمضان مبارک</div></div>
+        <div class="row"><div class="rainbow">20,03,2026</div><div class="line"></div><div class="rainbow urdu">عید الفطر</div></div>
+        <div class="row"><div class="rainbow">27,05,2026</div><div class="line"></div><div class="rainbow urdu">عید الاضحیٰ</div></div>
+        <div class="footer-small">
+            <span class="rainbow">Telegram username: @TALHATRADER3</span>
+        </div>
+    </div>
+
+    <script>
+        function checkLogin() {
+            var u = document.getElementById("user").value;
+            var p = document.getElementById("pass").value;
+
+            // Username: @TalhaTrader3
+            // Password: Talha Trader
+            if(u === "@TalhaTrader3" && p === "Talha Trader") {
+                document.getElementById("login-screen").style.display = "none";
+                document.getElementById("main-content").style.display = "block";
+            } else {
+                alert("Galat Password! Contact @TalhaTrader3");
+            }
+        }
+    </script>
+
+</body>
+</html>
